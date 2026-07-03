@@ -1,0 +1,25 @@
+# STM32CubeIDE build artifacts
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# IDE project files (optional — include if sharing exact project setup)
+.settings/
+.cproject
+.project
+
+# STM32CubeIDE generated files (keep only hand-written source)
+# Uncomment below if you want to exclude auto-generated HAL files:
+# Drivers/STM32F4xx_HAL_Driver/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
